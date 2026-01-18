@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+ActionBar {
+  background-color: #2196f3;
+  color: white;
+}
+
+Page {
+  background: white;
+  color: black;
+}
+
+.card {
+  background-color: white;
+  border-radius: 8;
+  elevation: 2;
+}
